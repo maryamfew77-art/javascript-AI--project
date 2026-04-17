@@ -1,0 +1,18 @@
+{
+  "name": "project-template",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.8"
+  },
+  "dependencies": {
+    "grok-sdk": "^0.0.1-security",
+    "groq-sdk": "^1.1.2"
+  }
+}
